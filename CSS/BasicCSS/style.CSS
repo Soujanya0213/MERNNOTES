@@ -1,0 +1,16 @@
+div{
+    width: 100px;
+    height: 100px;
+    background-color: indigo;
+    font-size: 50px;
+}
+
+/* h1 */
+h1{
+    color: beige;
+}
+
+p{
+    font-size: 30px;
+    color: aqua;
+}

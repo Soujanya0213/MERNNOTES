@@ -1,0 +1,82 @@
+/* id selector */
+#special{
+    color: red;
+    background-color: aqua;
+    font-size: 30px;
+}
+
+
+.soujanya{
+    color: violet;
+    background-color: chartreuse;
+    font-size: 40px;
+}
+
+/* attribute */
+a[href="http://google.com"]{
+    font-size: 50px;
+    color: crimson;
+}
+
+/* universal */
+*{
+    margin: 0;
+    padding: 0;
+    background-color: darkgray;
+    border: 2px solid brown;
+}
+
+/* combinator */
+
+/* Descendant */
+/* div h3{
+    font: 30px;
+    color: blue;
+} */
+
+/* way1 */
+div section article h3{
+    font-size: 40px;
+    color: red;
+}
+
+/* pseudo class */
+/* hover */
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    border: 2px solid black;
+}
+
+/* .box:hover{
+    background-color: blueviolet;
+    border: 10px solid red;
+    width: 100px;
+    height: 100px;
+} */
+
+/* active */
+.box:active{
+    background-color: blueviolet;
+    border: 10px solid red;
+    width: 100px;
+    height: 100px;
+}
+
+/* focus */
+input[type="text"]{
+    background-color: rgb(11, 223, 117);
+    font-size: 50px;
+}
+
+input[type="text"]:focus{
+    background-color: red;
+}
+
+.container{
+    width: 200px;
+    height: 250px;
+    /* background-color: rgb(203, 164, 235); */
+    /*   */
+}
